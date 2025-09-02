@@ -1,6 +1,9 @@
 A simple React-based authentication system with:
+
 ✅ Registration form
+
 ✅ Login form
+
 ✅ Dashboard with navigation & nested routes
 
 This project demonstrates form validation, routing, and component reusability in React.
