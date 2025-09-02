@@ -1,3 +1,59 @@
+A simple React-based authentication system with:
+✅ Registration form
+✅ Login form
+✅ Dashboard with navigation & nested routes
+
+This project demonstrates form validation, routing, and component reusability in React.
+
+🚀 Features
+🔑 Login Page
+
+Username & password validation
+
+Client-side error handling
+
+Redirects to Dashboard after successful login
+
+Link to Register for new users
+
+📝 Registration Page
+
+Fields: Full Name, Username, Email, Phone Number, Password, Confirm Password
+
+Validations:
+
+Full Name → cannot be empty
+
+Username → at least 6 characters, letters/numbers only
+
+Email → must end with @gmail.com
+
+Phone Number → 10 digits, starts with 6–9
+
+Password → at least 6 chars, must include uppercase, lowercase, number, and special char
+
+Confirm Password → must match password
+
+Redirects to Dashboard after successful registration
+
+📊 Dashboard
+
+Displays a header (with Child component from context)
+
+Navigation links: Home, About Us, Contact Us, Services, Feedback
+
+Uses Outlet from React Router to load child routes dynamically
+
+🛠️ Tech Stack
+
+React (with Hooks: useState, useContext, useNavigate)
+
+React Router DOM (for routing & nested routes)
+
+CSS (custom styles for each page)
+
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
