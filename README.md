@@ -56,7 +56,31 @@ React Router DOM (for routing & nested routes)
 
 CSS (custom styles for each page)
 
+📌 Usage Flow
 
+Register → Enter valid details → Redirects to Dashboard
+
+Login → Enter valid username/password → Redirects to Dashboard
+
+Dashboard → Navigate between Home, About Us, Contact Us, Services, Feedback
+
+🔄 Future Improvements
+
+Connect with backend (Spring Boot / Node.js + PostgreSQL)
+
+Add JWT authentication
+
+Store registered users in database instead of client memory
+
+Add Forgot Password feature
+
+Improve UI with Material UI or TailwindCSS
+
+👩‍💻 Author
+
+Parlapalli Jeevana Reddy
+
+📌 Full Stack Developer | React | Java | Spring Boot
 
 # React + Vite
 
